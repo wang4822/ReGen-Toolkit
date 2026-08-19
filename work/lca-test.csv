@@ -1,0 +1,3 @@
+name,category,quantity,unit,factor,weight,serviceLife,recovery,quality
+测试钢构,Structure,10,t,1800,10,60,90,epd
+测试保温,Envelope,100,m2,15,2,20,10,estimate
